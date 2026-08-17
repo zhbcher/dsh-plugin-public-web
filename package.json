@@ -1,0 +1,25 @@
+{
+  "name": "dsh-plugin-public-web",
+  "version": "0.1.0",
+  "description": "DSH WEB 公网插件：用户名密码登录 + 后台配置工作区。不修改原版 DSH WEB 任何代码，不影响 deepseek harness 升级",
+  "private": false,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "web",
+    "public",
+    "login"
+  ]
+}
